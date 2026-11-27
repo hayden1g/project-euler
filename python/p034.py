@@ -6,10 +6,10 @@ def solve() -> int:
     # ever have a sum big enough. 8 digit numbers will always have a sum
     # of 7 digits.
     for num in range(10, 2540160):
-        sum = 0
+        sums = 0
         for digit in str(num):
-            sum += math.factorial(int(digit))
-        if sum == num:
+            sums += math.factorial(int(digit))
+        if sums == num:
             total += num
     return total
 
