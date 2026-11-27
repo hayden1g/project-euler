@@ -1,5 +1,3 @@
-import math
-
 def solve() -> int:
     n = ""
     i = 1
