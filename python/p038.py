@@ -1,7 +1,4 @@
-import math
-
 def solve() -> int:
-    d = [1, 2, 3, 4, 5, 6, 7, 8, 9]
     best = 0
     # Number must be 4 digits, or else it wont fit.
     # Some 5 digit numbers can fit, but only < 50k.
@@ -18,6 +15,6 @@ def solve() -> int:
             best = max(best, int(digits))
     return best
 
-    
+
 if __name__ == "__main__":
     print(solve())

@@ -13,14 +13,12 @@ def solve() -> int:
             num = n
             for i in range(digits-1, 0, -1):
                 num = n % 10**i
-                if not (isprime(num)) or num == 1:
+                if not (isprime(num)):
                     p = False
             #rightleft
             for i in range(1,digits):
                 if not isprime(int(str(n)[:digits-i])):
                     p = False
-            if int(str(n)[:1]) == 1:
-                p = False
         if p is True:
             primes += 1
             sum += n
