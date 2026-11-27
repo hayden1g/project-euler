@@ -1,8 +1,8 @@
 from sympy import isprime
 
-def solve() -> int:
+def solve(limit: int = 1000000) -> int:
     count = 1
-    for num in range(1,1000000,2):
+    for num in range(1,limit,2):
         num_str = str(num)
         prime = True
         for i in range(len(num_str)):
